@@ -34,25 +34,25 @@ $$
 
 ### 习题 2.5
 
-设 $\Omega$ 是 $\mathbb{R}^n$ 中的有界区域, $\varphi\in C^0(\partial\Omega)$, $u\in C^2(\Omega)\cap C^0(\overline{\Omega})$ 是问题
+设 $\Omega$ 是 $\mathbb{R}^n$ 中的有界区域, $\phi\in C^0(\partial\Omega)$, $u\in C^2(\Omega)\cap C^0(\overline{\Omega})$ 是问题
 
 $$
 \begin{cases}
 \Delta u(x)=u^3(x)-u(x), & x\in\Omega,\\
-u(x)=\varphi(x), & x\in\partial\Omega
+u(x)=\phi(x), & x\in\partial\Omega
 \end{cases}
 $$
 
-的解. 证明: 若 $\max_{\partial\Omega}\lvert\varphi\rvert\le1$, 则 $\max_{\overline{\Omega}}\lvert u\rvert\le1$.
+的解. 证明: 若 $\max_{\partial\Omega}|\phi|\le1$, 则 $\max_{\overline{\Omega}}| u|\le1$.
 
 ### 习题 2.6
 
-设 $\Omega$ 是 $\mathbb{R}^n$ 中的有界区域, $f\in C^0(\overline{\Omega})$, $\varphi\in C^0(\partial\Omega)$. 证明: 下面 Laplace 方程 Dirichlet 外问题
+设 $\Omega$ 是 $\mathbb{R}^n$ 中的有界区域, $f\in C^0(\overline{\Omega})$, $\phi\in C^0(\partial\Omega)$. 证明: 下面 Laplace 方程 Dirichlet 外问题
 
 $$
 \begin{cases}
 \Delta u(x)=f(x), & x\in\mathbb{R}^n\setminus\overline{\Omega},\\
-u(x)=\varphi(x), & x\in\partial\Omega,\\
+u(x)=\phi(x), & x\in\partial\Omega,\\
 \lim_{x\to\infty}u(x)=0
 \end{cases}
 $$
@@ -61,42 +61,42 @@ $$
 
 ### 习题 2.9
 
-试证: 若 $\varphi\in C^0(\mathbb{R}^{n-1})\cap L^\infty(\mathbb{R}^{n-1})$, 则由 (2.5.9) 给出的 $u\in C^\infty(\mathbb{R}^n_+)\cap L^\infty(\mathbb{R}^n_+)$ 且满足
+试证: 若 $\phi\in C^0(\mathbb{R}^{n-1})\cap L^\infty(\mathbb{R}^{n-1})$, 则由 (2.5.9) 给出的 $u\in C^\infty(\mathbb{R}^n_+)\cap L^\infty(\mathbb{R}^n_+)$ 且满足
 
 $$
 \begin{cases}
 \Delta u=0, & x\in\mathbb{R}^n_+,\\
-\lim_{x\to x_0}u(x)=\varphi(x_0), & x_0\in\partial\mathbb{R}^n_+.
+\lim_{x\to x_0}u(x)=\phi(x_0), & x_0\in\partial\mathbb{R}^n_+.
 \end{cases}
 $$
 
 其中 (2.5.9) 是上半空间的 Poisson 公式
 
 $$
-u(x)=\frac{2x_n}{\omega_n}\int_{\mathbb{R}^{n-1}}\frac{\varphi(y')}{\left(\lvert x'-y'\rvert^2+x_n^2\right)^{\frac n2}}\,dy'.
+u(x)=\frac{2x_n}{\omega_n}\int_{\mathbb{R}^{n-1}}\frac{\phi(y')}{\left(| x'-y'|^2+x_n^2\right)^{\frac n2}}\,dy'.
 $$
 
 ### 习题 2.10
 
-设 $B_r\equiv\{x\in\mathbb{R}^n:\lvert x\rvert<r\}$, $f\in C^0(\overline{B_r})$, $\varphi\in C^0(\partial B_r)$, $u\in C^2(B_r)\cap C^0(\overline{B_r})$ 是 Dirichlet 问题
+设 $B_r\equiv\{x\in\mathbb{R}^n:| x|<r\}$, $f\in C^0(\overline{B_r})$, $\phi\in C^0(\partial B_r)$, $u\in C^2(B_r)\cap C^0(\overline{B_r})$ 是 Dirichlet 问题
 
 $$
 \begin{cases}
 \Delta u=f(x), & x\in B_r,\\
-u=\varphi(x), & x\in\partial B_r
+u=\phi(x), & x\in\partial B_r
 \end{cases}
 $$
 
 的解. 证明: 当 $n\ge3$ 时,
 
 $$
-u(0)=\frac1{\omega_nr^{n-1}}\int_{\partial B_r}\varphi(x)\,dS+\frac1{(n-2)\omega_n}\int_{B_r}\left(\frac1{r^{n-2}}-\frac1{\lvert x\rvert^{n-2}}\right)f(x)\,dx;
+u(0)=\frac1{\omega_nr^{n-1}}\int_{\partial B_r}\phi(x)\,dS+\frac1{(n-2)\omega_n}\int_{B_r}\left(\frac1{r^{n-2}}-\frac1{| x|^{n-2}}\right)f(x)\,dx;
 $$
 
 当 $n=2$ 时,
 
 $$
-u(0)=\frac1{2\pi r}\int_{\partial B_r}\varphi(x)\,dS+\frac1{2\pi}\int_{B_r}\left(\ln\lvert x\rvert-\ln r\right)f(x)\,dx.
+u(0)=\frac1{2\pi r}\int_{\partial B_r}\phi(x)\,dS+\frac1{2\pi}\int_{B_r}\left(\ln| x|-\ln r\right)f(x)\,dx.
 $$
 
 ### 习题 2.12
@@ -110,7 +110,7 @@ $$
 $$
 \begin{cases}
 \Delta u=0, & x\in\mathbb{R}^2_+,\\
-u|_{x_2=0}=\dfrac1{1+x_1^2}, & x_1\in\mathbb{R}^1
+u\vert_{x_2=0}=\dfrac1{1+x_1^2}, & x_1\in\mathbb{R}^1
 \end{cases}
 $$
 
@@ -139,12 +139,12 @@ $$
 
 ### 习题 2.22
 
-设 $\Omega$ 是 $\mathbb{R}^2$ 的一个有界区域, 且满足内圆条件, $\varphi\in C^0(\partial\Omega)$. 试证 Dirichlet 外问题
+设 $\Omega$ 是 $\mathbb{R}^2$ 的一个有界区域, 且满足内圆条件, $\phi\in C^0(\partial\Omega)$. 试证 Dirichlet 外问题
 
 $$
 \begin{cases}
 \Delta u=0, & x\in\mathbb{R}^2\setminus\overline{\Omega},\\
-u=\varphi(x), & x\in\partial\Omega,\\
+u=\phi(x), & x\in\partial\Omega,\\
 u\text{~在~}\mathbb{R}^2\setminus\Omega\text{~上有界}
 \end{cases}
 $$
@@ -155,19 +155,19 @@ $$
 
 ### 习题 3.1
 
-设 $\varphi\in C^0(\partial_pQ_T)$, $c>0$ 是一个常数. 若 $u\in C^{2,1}(Q_T)\cap C^0(\overline{Q_T})$ 是问题
+设 $\phi\in C^0(\partial_pQ_T)$, $c>0$ 是一个常数. 若 $u\in C^{2,1}(Q_T)\cap C^0(\overline{Q_T})$ 是问题
 
 $$
 \begin{cases}
 u_t-\Delta u-cu=0, & (x,t)\in Q_T,\\
-u=\varphi(x,t), & (x,t)\in\partial_pQ_T
+u=\phi(x,t), & (x,t)\in\partial_pQ_T
 \end{cases}
 $$
 
 的解, 证明: 在 $\overline{Q_T}$ 上
 
 $$
-\lvert u(x,t)\rvert\le e^{cT}\max_{\partial_pQ_T}\lvert\varphi\rvert.
+| u(x,t)|\le e^{cT}\max_{\partial_pQ_T}|\phi|.
 $$
 
 ### 习题 3.2
@@ -191,7 +191,7 @@ $$
 $$
 \begin{cases}
 u_t-a^2u_{xx}-bu_x-cu=f(x,t), & -\infty<x<+\infty,\quad t>0,\\
-u(x,0)=\varphi(x), & -\infty<x<+\infty
+u(x,0)=\phi(x), & -\infty<x<+\infty
 \end{cases}
 $$
 
@@ -210,7 +210,7 @@ $$
 
 ### 习题 3.8
 
-设 $Lu=u_t-\Delta u+\lvert\nabla u\rvert$. 证明: 对于算子 $L$ 比较原理成立: 若 $u$, $v\in C^{2,1}(Q_T)\cap C^0(\overline{Q_T})$ 满足
+设 $Lu=u_t-\Delta u+|\nabla u|$. 证明: 对于算子 $L$ 比较原理成立: 若 $u$, $v\in C^{2,1}(Q_T)\cap C^0(\overline{Q_T})$ 满足
 
 $$
 \begin{cases}
@@ -228,7 +228,7 @@ $$
 $$
 \begin{cases}
 u_t-a^2u_{xx}=0, & -\infty<x<+\infty,\quad t>0,\\
-u(x,0)=\begin{cases}\frac1h, & \lvert x\rvert\le h,\\ 0, & \lvert x\rvert>h\end{cases}
+u(x,0)=\begin{cases}\frac1h, & | x|\le h,\\ 0, & | x|>h\end{cases}
 \end{cases}
 $$
 
